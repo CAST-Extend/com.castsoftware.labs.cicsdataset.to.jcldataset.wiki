@@ -28,6 +28,10 @@ The extension is published under GNU LGPL v3 open source license
 <a name="introduction"></a>
 # Introduction 
 This extension creates link between CICS Dataset to JCL Dataset.
+Use case:
+Function Point
+Application Discovery
+
 
 <a name="situation"></a>
 # In what situation should you install this extension?
