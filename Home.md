@@ -32,6 +32,7 @@ Use case:
 Function Point
 Application Discovery
 
+PLEASE NOTE, in order to see CICS Dataset objects in CAST Imaging, please go to the location <>\CAST\ImagingSystem\imagingetl\scriptsdefault and select the file obj_typ.csv. In this file please change the value of CICS DataSet to FALSE and then ETL the application again.
 
 <a name="situation"></a>
 # In what situation should you install this extension?
